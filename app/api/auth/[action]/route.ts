@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const apiUrl = process.env.THEPA_API_URL ?? "http://localhost:3001";
+const apiUrl = process.env.THEPA_API_URL ?? "http://localhost:3000";
 const cookieName = "thepa_session";
 
 async function handle(request: NextRequest, action: string) {

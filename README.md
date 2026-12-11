@@ -14,13 +14,13 @@ npm ci
 npm run dev
 ```
 
-Le site est disponible sur [http://localhost:3000](http://localhost:3000).
+Le site est disponible sur [http://localhost:3001](http://localhost:3001).
 
 ## Connexion et inscription
 
-Configurer et démarrer l'API avec ses migrations, par exemple sur le port 3001
-(le site utilise le port 3000). Par défaut le site contacte
-`http://localhost:3001` côté serveur ; définir `THEPA_API_URL` dans
+Configurer et démarrer l'API avec ses migrations sur le port 3000
+(le site utilise le port 3001). Par défaut le site contacte
+`http://localhost:3000` côté serveur ; définir `THEPA_API_URL` dans
 `.env.local` pour utiliser une autre adresse, puis redémarrer Next.js.
 La page `/connexion` permet de créer un compte, de se connecter et de se
 déconnecter. Le jeton est conservé dans un cookie HTTP-only.
