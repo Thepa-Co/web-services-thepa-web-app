@@ -1,13 +1,16 @@
 {
-  "name": "thepa-web-app",
+  "name": "pathe-home",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3001",
     "build": "next build",
-    "start": "next start"
+    "start": "next start -p 3001",
+    "format": "prettier --write 'app/**/*.{ts,tsx,css}'",
+    "format:check": "prettier --check 'app/**/*.{ts,tsx,css}'"
   },
   "dependencies": {
+    "lucide-react": "^0.468.0",
     "next": "^15.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
@@ -16,6 +19,7 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "prettier": "^3.10.1",
     "typescript": "^5.0.0"
   }
 }
