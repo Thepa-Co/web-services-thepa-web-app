@@ -1,6 +1,7 @@
 "use client";
 
 import { DisabledLink } from "./disabled-link";
+import Link from "next/link";
 
 import { useState } from "react";
 import {
@@ -108,14 +109,14 @@ export default function Home() {
             >
               <Search size={19} />
             </button>
-            <DisabledLink
+            <Link
               className="icon-button"
-              href="https://www.pathe.fr/compte"
+              href="/connexion"
               aria-label="Mon compte"
               title="Mon compte"
             >
               <UserRound size={20} />
-            </DisabledLink>
+            </Link>
             <button className="language">
               FR <ChevronDown size={15} />
             </button>

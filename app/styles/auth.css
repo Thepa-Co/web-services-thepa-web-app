@@ -1,0 +1,156 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 24px;
+  background: radial-gradient(ellipse at 24% 78%, #354151, #202734 65%);
+  color: #14171b;
+}
+
+.auth-background-brand {
+  position: fixed;
+  left: 7%;
+  bottom: 14%;
+  width: min(25vw, 350px);
+}
+
+.auth-background-brand img,
+.auth-logo img {
+  display: block;
+  width: 100%;
+}
+
+.auth-card {
+  position: relative;
+  width: min(100%, 400px);
+  padding: 40px;
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 8px 40px #00000014;
+}
+
+.auth-logo {
+  display: block;
+  width: 110px;
+  margin: 0 auto 30px;
+}
+
+.auth-card h1 {
+  margin: 0 0 42px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.auth-form {
+  display: grid;
+  gap: 18px;
+}
+
+.auth-form label {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  color: #555;
+  font-size: 14px;
+}
+
+.auth-form input {
+  width: 100%;
+  height: 52px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+  padding: 0 14px;
+  color: #161616;
+  background: #fff;
+}
+
+.auth-form input:focus {
+  border-color: #e6c95d;
+  outline: 2px solid #f3d66f;
+}
+
+.auth-hint {
+  margin: -10px 0 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.auth-submit {
+  width: 100%;
+  min-height: 52px;
+  border: 0;
+  border-radius: 5px;
+  background: #f3d66f;
+  color: #17191c;
+  font-weight: 700;
+}
+
+.auth-submit:hover {
+  background: #edcc55;
+}
+.auth-submit:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+.auth-switch {
+  margin: 22px 0 0;
+  line-height: 1.5;
+  font-size: 14px;
+}
+.auth-switch button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #24292f;
+  font-weight: 700;
+}
+.auth-switch button:hover,
+.auth-account a:hover {
+  text-decoration: underline;
+}
+.auth-alert,
+.auth-message {
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.auth-alert {
+  color: #9c2525;
+  background: #ffebeb;
+}
+.auth-message {
+  color: #1b663a;
+  background: #e9f8ed;
+}
+.auth-account {
+  display: grid;
+  gap: 16px;
+}
+.auth-account p {
+  margin: 0;
+}
+.auth-account a {
+  text-align: center;
+  font-weight: 700;
+}
+
+@media (min-width: 1000px) {
+  .auth-card {
+    margin-left: 22vw;
+  }
+}
+
+@media (max-width: 700px) {
+  .auth-page {
+    padding: 24px 16px;
+  }
+  .auth-background-brand {
+    display: none;
+  }
+  .auth-card {
+    padding: 32px 24px;
+  }
+}
